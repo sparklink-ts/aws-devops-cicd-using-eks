@@ -1,4 +1,11 @@
-***Angular Based Frontend Deployments***
+<!--
+SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-License-Identifier: Proprietary
+-->
+
+# Frontend Deployment using Angular on AWS Cloud
+
+
 
 To deploy an Angular application using AWS CodePipeline, the standard approach is to use Amazon S3 for static website hosting or Amazon EC2 with CodeDeploy for server-side rendering or more complex setups. The S3 method is typically more cost-effective and scalable for standard Angular single-page applications (SPAs). 
 Core AWS Services Involved 
@@ -51,3 +58,5 @@ The following steps outline how to set up an automated CI/CD pipeline:
 Once the pipeline successfully runs, your Angular application will be accessible via the S3 bucket's website endpoint URL. Any future code pushes to your source repository will automatically trigger a new build and deployment cycle, automating your release process. 
 
 
+---
+&copy; 2026 SparkLink Technology Services All rights reserved.
