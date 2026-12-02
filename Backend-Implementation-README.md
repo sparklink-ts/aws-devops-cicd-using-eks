@@ -1,5 +1,11 @@
+<!--
+SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-License-Identifier: Proprietary
+-->
 
-***Microservice based Backend Service Deployments:***
+# Backend Deployment using Microservice based architecture on AWS Cloud
+
+
 
 To deploy a Spring Boot application using AWS CodePipeline, the general process involves setting up a CI/CD workflow that sources your code, builds it, and deploys it to a target environment such as Amazon EKS.  
 
@@ -57,6 +63,8 @@ To deploy a Spring Boot application using AWS CodePipeline, the general process 
 	Amazon API Gateway is a fully managed service that helps to create, publish, maintain, monitor, and secure APIs at any scale. APIs act as the "front door" for applications to access data, business logic, or functionality from your backend services. Using API Gateway, you can create RESTful APIs and WebSocket APIs that enable real-time two-way communication applications. 
    API gateway connects between microservices
       
+---
+&copy; 2026 SparkLink Technology Services All rights reserved.
 
    
 
