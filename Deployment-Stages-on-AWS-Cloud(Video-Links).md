@@ -1,4 +1,10 @@
-**AWS CICD Stages Video Links:**
+<!--
+SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-License-Identifier: Proprietary
+-->
+
+# Deployment stages on AWS Cloud (Video Links)
+
 
 **Backend Service Deployment using AWS Services:**
 
@@ -30,3 +36,5 @@
 23. *Auto Code Deployment using Code Pipeline on S3:* https://youtu.be/xmsdUtcf09M
 24. *Delete the Services:* 
 
+---
+&copy; 2026 SparkLink Technology Services All rights reserved.
