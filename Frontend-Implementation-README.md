@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-FileCopyrightText: © 2026 SparkHRM
 SPDX-License-Identifier: Proprietary
 -->
 
@@ -59,4 +59,4 @@ Once the pipeline successfully runs, your Angular application will be accessible
 
 
 ---
-&copy; 2026 SparkLink Technology Services All rights reserved.
+&copy; 2026 SparkHRM All rights reserved.
