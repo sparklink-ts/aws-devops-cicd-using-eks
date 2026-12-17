@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-FileCopyrightText: © 2026 SparkHRM
 SPDX-License-Identifier: Proprietary
 -->
 
@@ -64,7 +64,7 @@ To deploy a Spring Boot application using AWS CodePipeline, the general process 
    API gateway connects between microservices
       
 ---
-&copy; 2026 SparkLink Technology Services All rights reserved.
+&copy; 2026 SparkHRM All rights reserved.
 
    
 
