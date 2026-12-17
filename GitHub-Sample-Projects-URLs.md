@@ -1,7 +1,8 @@
 <!--
-SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-FileCopyrightText: © 2026 SparkHRM
 SPDX-License-Identifier: Proprietary
 -->
+
 
 # Github Sample Repository Links
 
@@ -19,4 +20,4 @@ https://github.com/sparklink-ts/aws-devops-cicd-using-eks/blob/master/AWS-JSBM-R
 
 
 ---
-&copy; 2026 SparkLink Technology Services All rights reserved.
+&copy; 2026 SparkHRM All rights reserved.
